@@ -1,7 +1,7 @@
 # Coordinated Resistance–Virulence Organization Across Urban Microbiomes
 This repository contains the computational workflows, ecological analyses, and machine-learning frameworks used in the study:
 ## "Coordinated resistance–virulence organization across urban microbiomes reveals context-dependent ecological structuring"
-### currently under review at npj Biofilms and Microbiomes.
+### Accepted at npj Biofilms and Microbiomes [https://doi.org/10.1038/s41522-026-01158-6].
 
 The project investigates how antimicrobial resistance (ARG) and virulence factor (VF) mechanisms are coordinated within genome-resolved urban microbiomes across built environments, and how these coordinated functional architectures relate to ecological differentiation, perturbation dynamics, and predictive environmental organization.
 
@@ -161,8 +161,8 @@ currently
 
 ------------------------------------------------------------------------
 # Citation and Usage
-If you use this repository, analytical framework, or associated workflows, please cite the corresponding manuscript once published.
-Until the peer-review process is complete, we respectfully request that the repository not be redistributed, repackaged, or used in derivative publications without prior communication with the authors.
+If you use this repository, analytical framework, or associated workflows, please cite the corresponding manuscript [https://doi.org/10.1038/s41522-026-01158-6].
+
 For collaborations, questions, or reuse requests, please contact:
 
 ### Suleiman Aminu(suleiman.aminu@um6p.ma) or Rachid Daoud (rachid.daoud@um6p.ma)
